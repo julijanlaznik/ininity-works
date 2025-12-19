@@ -1,0 +1,7 @@
+{
+  "name": "Infinity WXRKS",
+  "description": "Premium Automotive Studio - Detailing, PPF, Wrapping & Performance Enhancements. A luxury digital showroom experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
